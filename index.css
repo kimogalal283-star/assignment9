@@ -1,0 +1,30 @@
+ body { font-family: 'Inter', sans-serif; background-color: #f3f4f6; position: relative; min-height: 100vh; overflow-x: hidden; }
+        
+        /* Background Bubbles */
+        .bg-bubbles { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; overflow: hidden; }
+        .bubble { position: absolute; border-radius: 50%; opacity: 0.6; filter: blur(60px); }
+        .bubble-1 { top: -10%; left: -10%; width: 500px; height: 500px; background: #dbeafe; }
+        .bubble-2 { bottom: -10%; right: -10%; width: 400px; height: 400px; background: #f3e8ff; }
+        .bubble-3 { top: 40%; left: 40%; width: 300px; height: 300px; background: #d1fae5; }
+
+        /* Custom Styles */
+        .brand-text { background: linear-gradient(135deg, #2563eb, #4f46e5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .logo-box { width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg, #2563eb, #4f46e5); display: flex; align-items: center; justify-content: center; }
+        .btn-gradient { background: linear-gradient(135deg, #2563eb, #4f46e5); border: none; color: white; border-radius: 8px; transition: transform 0.2s; }
+        .btn-gradient:hover { transform: translateY(-1px); color: white; opacity: 0.95; }
+        
+        .search-icon { position: absolute; top: 50%; left: 15px; transform: translateY(-50%); color: #9ca3af; }
+        .search-input { padding-left: 45px; border-radius: 12px; border: 1px solid #e5e7eb; padding-top: 12px; padding-bottom: 12px; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); }
+        .search-input:focus { border-color: #6366f1; outline: none; box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1); }
+
+        .side-icon { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+        
+        /* Avatar Upload */
+        .avatar-upload { position: relative; cursor: pointer; transition: transform 0.2s; display: inline-block; }
+        .avatar-upload:hover { transform: scale(1.02); }
+        .avatar-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.4); border-radius: 50%; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.2s; }
+        .avatar-upload:hover .avatar-overlay { opacity: 1; }
+
+        /* Card Hover Effect */
+        .contact-card { transition: all 0.2s ease; }
+        .contact-card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.05) !important; }
